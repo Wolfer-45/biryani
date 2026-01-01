@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useRef, useEffect, useState, useCallback } from "react";
@@ -50,7 +51,7 @@ export const useFrameAnimation = (
     const canvas = canvasRef.current;
     const ctx = canvas?.getContext("2d");
     const img = imagesRef.current[frame];
-    if (!canvas || !ctx || !img || !img.complete) return;
+    if (!canvas || !ctx || !img || !img.complete || img.naturalHeight === 0) return;
 
     // Scale image to fit canvas while maintaining aspect ratio
     const hRatio = canvas.width / img.width;
