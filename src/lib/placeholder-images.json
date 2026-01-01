@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "brand-story-handi",
+      "description": "A close-up of a traditional biryani handi being cooked over a fire.",
+      "imageUrl": "https://images.unsplash.com/photo-1627984483858-5ad55e34fa80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb29raW5nJTIwcHJvY2Vzc3xlbnwwfHx8fDE3NjcyNjI2Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking process"
+    },
+    {
+      "id": "biryani-hyderabadi",
+      "description": "Hyderabadi Chicken Biryani in a handi.",
+      "imageUrl": "https://images.unsplash.com/photo-1599043513900-ed6fe01d3833?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjaGlja2VuJTIwYmlyeWFuaXxlbnwwfHx8fDE3NjcyNjI2Mzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "chicken biryani"
+    },
+    {
+      "id": "biryani-kolkata",
+      "description": "Kolkata Mutton Biryani in a handi.",
+      "imageUrl": "https://images.unsplash.com/photo-1705174299330-939dd03cc864?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtdXR0b24lMjBiaXJ5YW5pfGVufDB8fHx8MTc2NzI2MjYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mutton biryani"
+    },
+    {
+      "id": "biryani-lucknowi",
+      "description": "Lucknowi Awadhi Biryani in a handi.",
+      "imageUrl": "https://images.unsplash.com/photo-1688929538805-9269ca9edaaa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhd2FkaGklMjBiaXJ5YW5pfGVufDB8fHx8MTc2NzI2MjYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "awadhi biryani"
+    },
+    {
+      "id": "biryani-veg",
+      "description": "Vegetable Biryani in a handi.",
+      "imageUrl": "https://images.unsplash.com/photo-1751560049001-4d0cc7ff407d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dmVnZXRhYmxlJTIwYmlyeWFuaXxlbnwwfHx8fDE3NjcxOTYyMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vegetable biryani"
+    },
+    {
+      "id": "biryani-prawn",
+      "description": "Prawn Biryani in a handi.",
+      "imageUrl": "https://images.unsplash.com/photo-1589307904488-7d60ff29c975?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcmF3biUyMGJpcnlhbml8ZW58MHx8fHwxNzY3MjYyNjM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "prawn biryani"
+    },
+    {
+      "id": "biryani-egg",
+      "description": "Egg Biryani in a handi.",
+      "imageUrl": "https://images.unsplash.com/photo-1756892924642-2a66a5c4c3a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxlZ2clMjBiaXJ5YW5pfGVufDB8fHx8MTc2NzI2MjYzOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "egg biryani"
+    },
+    {
+      "id": "cta-background",
+      "description": "A blurred background image of a delicious biryani.",
+      "imageUrl": "https://images.unsplash.com/photo-1747518596596-ea74c0643220?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxiaXJ5YW5pJTIwZm9vZHxlbnwwfHx8fDE3NjcyNTA3MTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "biryani food"
+    }
+  ]
 }
