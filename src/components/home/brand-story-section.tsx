@@ -32,23 +32,23 @@ const BrandStorySection = () => {
   const storyImage = placeholderImages.find(p => p.id === 'brand-story-handi');
 
   return (
-    <section id="about" className="py-20 md:py-32 bg-secondary">
+    <section id="about" className="py-20 md:py-32 bg-secondary/30">
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-5 gap-12 items-center">
           <div className="md:col-span-3">
-            <h2 className="text-3xl md:text-4xl font-headline font-bold text-primary mb-6">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
               {brandStory.headline}
             </h2>
-            <div className="space-y-4 text-foreground/80 leading-relaxed">
+            <div className="space-y-4 text-muted-foreground leading-relaxed">
               {brandStory.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
             </div>
             <div className="mt-12 grid sm:grid-cols-3 gap-6">
               {brandStats.map((stat, i) => {
                 const Icon = statIcons[i];
                 return (
-                  <Card key={i} className="p-6 text-center bg-background shadow-lg">
+                  <Card key={i} className="p-6 text-center bg-background/50 border-border/50 shadow-lg">
                     <Icon className="h-10 w-10 text-primary mx-auto mb-3"/>
-                    <p className="text-2xl font-bold font-headline">{stat.value}</p>
+                    <p className="text-2xl font-bold">{stat.value}</p>
                     <p className="text-sm text-muted-foreground">{stat.label}</p>
                   </Card>
                 );

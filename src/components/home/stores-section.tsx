@@ -9,13 +9,13 @@ const StoresSection = () => {
   return (
     <section id="stores" className="py-20 md:py-32 bg-background">
       <div className="container mx-auto px-4">
-        <h2 className="text-3xl md:text-4xl font-headline font-bold text-primary text-center mb-12">
+        <h2 className="text-3xl md:text-4xl font-bold text-foreground text-center mb-12">
           Find Us Near You
         </h2>
         <Accordion type="single" collapsible className="w-full max-w-4xl mx-auto">
           {Object.entries(storeLocations).map(([city, stores]) => (
-            <AccordionItem key={city} value={city}>
-              <AccordionTrigger className="text-xl font-headline hover:text-primary">
+            <AccordionItem key={city} value={city} className="border-border/50">
+              <AccordionTrigger className="text-xl hover:text-primary hover:no-underline">
                 <div className="flex items-center gap-3">
                   <MapPin className="w-6 h-6 text-primary" />
                   {city} ({stores.length} locations)
@@ -24,9 +24,9 @@ const StoresSection = () => {
               <AccordionContent>
                 <div className="grid md:grid-cols-2 gap-6 pt-4">
                   {stores.map((store, index) => (
-                    <Card key={index} className="bg-secondary">
+                    <Card key={index} className="bg-secondary/30 border-border/50">
                       <CardContent className="p-6 space-y-3">
-                        <h3 className="font-bold font-headline">{store.name}</h3>
+                        <h3 className="font-bold">{store.name}</h3>
                         <p className="text-sm text-muted-foreground flex items-start gap-2">
                           <MapPin className="w-4 h-4 mt-0.5 shrink-0" />
                           <span>{store.address}</span>

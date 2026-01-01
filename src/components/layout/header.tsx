@@ -24,7 +24,13 @@ const Header = () => {
   const scrollToSection = (id: string) => {
     const element = document.getElementById(id);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+        let yOffset = -80; // height of the header
+        if (id === 'home') {
+            yOffset = 0;
+        }
+        const y = element.getBoundingClientRect().top + window.scrollY + yOffset;
+
+        window.scrollTo({top: y, behavior: 'smooth'});
     }
     setIsOpen(false);
   };
@@ -32,13 +38,13 @@ const Header = () => {
   return (
     <header
       className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+        "fixed top-0 left-0 right-0 z-40 transition-all duration-300",
         isScrolled ? "bg-background/80 backdrop-blur-sm shadow-md" : "bg-transparent"
       )}
     >
       <nav className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          <Link href="/" className="text-2xl font-headline font-bold text-primary">
+          <Link href="/" className="text-2xl font-bold text-primary">
             Biryani By Kilo
           </Link>
 
@@ -56,12 +62,14 @@ const Header = () => {
 
           <div className="flex items-center space-x-2 md:space-x-4">
              <div className="relative">
-                <ShoppingCart className="h-6 w-6 text-foreground/80" />
-                {cartCount > 0 && (
-                    <span className="absolute -top-2 -right-2 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-foreground">
-                        {cartCount}
-                    </span>
-                )}
+                <Button variant="ghost" size="icon" className="relative">
+                    <ShoppingCart className="h-6 w-6 text-foreground/80" />
+                    {cartCount > 0 && (
+                        <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-primary text-xs font-bold text-primary-foreground">
+                            {cartCount}
+                        </span>
+                    )}
+                </Button>
             </div>
             <div className="hidden md:block">
               <Button>Order Now</Button>

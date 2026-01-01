@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useRef, useEffect, useState, useCallback } from "react";
@@ -79,10 +78,10 @@ export const useFrameAnimation = (
     }
     
     const handleScroll = () => {
-        const scrollFraction = window.scrollY / (window.innerHeight);
+        const scrollFraction = window.scrollY / window.innerHeight;
         const frameIndex = Math.min(
             frameCount - 1,
-            Math.max(0, Math.floor(scrollFraction * frameCount))
+            Math.max(0, Math.floor(scrollFraction * (frameCount -1)))
         );
 
         if (frameIndex !== frameRef.current) {
